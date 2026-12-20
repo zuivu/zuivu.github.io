@@ -108,6 +108,7 @@ a:hover { text-decoration-thickness: 2px; }
 .project__sub, .cert__meta { margin: 0 0 8px; color: var(--muted); }
 .project__bullets, .cert__courses { margin: 0; padding-left: 20px; }
 .project__bullets li, .cert__courses li { margin: 2px 0; }
+.cert__badges { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 8px; }
 
 /* Skills */
 .skills { margin: 0; }
