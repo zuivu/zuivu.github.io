@@ -1,3 +1,9 @@
+- name: AI Agent Evals and Reliability
+  issuer: O'Reilly (Packt Publishing)
+  url: https://www.credly.com/badges/95e35d9c-3495-4069-b6a4-a2cc67912a2d/public_url
+  note:
+  courses: []
+
 - name: Machine Learning in Production
   issuer: DeepLearning.AI
   url: https://coursera.org/share/a930d2aec882c64cc2ec0501e79834c0
